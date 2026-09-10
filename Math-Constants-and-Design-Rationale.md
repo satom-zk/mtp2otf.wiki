@@ -1,5 +1,3 @@
-# Math Constants and Design Rationale
-
 [Home](https://github.com/satom-zk/mtp2otf/wiki/Home)
 
 This page documents all **56 MathConstants**, the separate `MinConnectorOverlap` field, and the prime compatibility design in MTPro2 Math. It identifies the inputs, current formulas, recorded rationale, and limits of the available evidence.
