@@ -1,5 +1,3 @@
-# Development and Validation
-
 [Home](https://github.com/satom-zk/mtp2otf/wiki/Home)
 
 mtp2otf was developed with Claude and ChatGPT. AI assisted with source analysis, implementation, and inspection programs; the human developer tested application output and made acceptance decisions. The method is applicable to other Type 1 math projects, while the converter's mappings remain specific to MTPro2.
