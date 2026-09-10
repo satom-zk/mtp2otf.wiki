@@ -1,5 +1,3 @@
-# Glyphs and Features
-
 [Home](https://github.com/satom-zk/mtp2otf/wiki/Home)
 
 ## Full and Lite
