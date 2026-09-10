@@ -1,5 +1,3 @@
-# Spacing and Engine Behavior
-
 [Home](https://github.com/satom-zk/mtp2otf/wiki/Home)
 
 The font stores advances, italic corrections, and ordinary pair adjustments separately. The application decides how these records participate in a mathematical structure.
